@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .stroke-white {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.9);
+  }
+  
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.25);
+  }
+}
+
+/* Smooth background ambient noise / glass glow */
+body {
+  background-color: #050505;
+  color: #ffffff;
+  overflow-x: hidden;
+}

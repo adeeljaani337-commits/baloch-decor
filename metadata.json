@@ -1,0 +1,6 @@
+{
+  "name": "Baloch Decor",
+  "description": "Premium Automobile Decoration & Accessories store featuring luxury car interior/exterior products, 3D presentation, bilingual support, WhatsApp ordering, and admin inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
